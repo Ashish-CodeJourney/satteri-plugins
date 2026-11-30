@@ -13,7 +13,9 @@
     "katex",
     "latex",
     "tex",
-    "rehype-katex"
+    "rehype-katex",
+    "withastro",
+    "utility"
   ],
   "license": "MIT",
   "author": "Ashish Vaghela <ashish.vaghela@nelkinda.com> (https://ashish-codejourney.github.io/)",

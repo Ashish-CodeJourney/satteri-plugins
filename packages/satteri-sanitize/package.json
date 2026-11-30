@@ -12,7 +12,9 @@
     "sanitize",
     "xss",
     "security",
-    "rehype-sanitize"
+    "rehype-sanitize",
+    "withastro",
+    "utility"
   ],
   "license": "MIT",
   "author": "Ashish Vaghela <ashish.vaghela@nelkinda.com> (https://ashish-codejourney.github.io/)",
