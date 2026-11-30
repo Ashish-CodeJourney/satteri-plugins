@@ -1,6 +1,6 @@
 {
   "name": "satteri-sanitize",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Sätteri plugin to sanitize HTML in Markdown — a port of rehype-sanitize.",
   "keywords": [
     "satteri",

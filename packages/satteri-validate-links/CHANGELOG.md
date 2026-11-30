@@ -1,5 +1,11 @@
 # satteri-validate-links
 
+## 0.4.1
+
+### Patch Changes
+
+- f251f94: Add npm keywords so the packages appear in the Astro integrations library.
+
 ## 0.4.0
 
 ### Minor Changes

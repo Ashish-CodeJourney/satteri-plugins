@@ -1,5 +1,11 @@
 # satteri-slug
 
+## 0.3.1
+
+### Patch Changes
+
+- f251f94: Add npm keywords so the packages appear in the Astro integrations library.
+
 ## 0.3.0
 
 ### Minor Changes
