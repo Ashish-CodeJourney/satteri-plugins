@@ -13,7 +13,9 @@
     "mathjax",
     "latex",
     "tex",
-    "rehype-mathjax"
+    "rehype-mathjax",
+    "withastro",
+    "utility"
   ],
   "license": "MIT",
   "author": "Ashish Vaghela <ashish.vaghela@nelkinda.com> (https://ashish-codejourney.github.io/)",

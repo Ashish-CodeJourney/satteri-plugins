@@ -12,7 +12,9 @@
     "links",
     "validate",
     "broken-links",
-    "remark-validate-links"
+    "remark-validate-links",
+    "withastro",
+    "utility"
   ],
   "license": "MIT",
   "author": "Ashish Vaghela <ashish.vaghela@nelkinda.com> (https://ashish-codejourney.github.io/)",

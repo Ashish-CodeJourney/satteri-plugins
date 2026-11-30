@@ -12,7 +12,10 @@
     "heading",
     "anchor",
     "autolink",
-    "rehype-autolink-headings"
+    "rehype-autolink-headings",
+    "withastro",
+    "utility",
+    "accessibility"
   ],
   "license": "MIT",
   "author": "Ashish Vaghela <ashish.vaghela@nelkinda.com> (https://ashish-codejourney.github.io/)",

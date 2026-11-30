@@ -12,7 +12,9 @@
     "breaks",
     "line-break",
     "newline",
-    "remark-breaks"
+    "remark-breaks",
+    "withastro",
+    "utility"
   ],
   "license": "MIT",
   "author": "Ashish Vaghela <ashish.vaghela@nelkinda.com> (https://ashish-codejourney.github.io/)",

@@ -12,7 +12,10 @@
     "slug",
     "heading",
     "anchor",
-    "rehype-slug"
+    "rehype-slug",
+    "withastro",
+    "utility",
+    "seo"
   ],
   "license": "MIT",
   "author": "Ashish Vaghela <ashish.vaghela@nelkinda.com> (https://ashish-codejourney.github.io/)",

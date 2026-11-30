@@ -13,7 +13,9 @@
     "bibliography",
     "bibtex",
     "csl",
-    "rehype-citation"
+    "rehype-citation",
+    "withastro",
+    "utility"
   ],
   "license": "MIT",
   "author": "Ashish Vaghela <ashish.vaghela@nelkinda.com> (https://ashish-codejourney.github.io/)",
