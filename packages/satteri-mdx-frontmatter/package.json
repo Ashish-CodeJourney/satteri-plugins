@@ -1,6 +1,6 @@
 {
   "name": "satteri-mdx-frontmatter",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Sätteri plugin to expose MDX frontmatter as exports — a port of remark-mdx-frontmatter.",
   "keywords": [
     "satteri",

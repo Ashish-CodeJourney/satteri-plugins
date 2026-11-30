@@ -1,6 +1,6 @@
 {
   "name": "satteri-katex",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Sätteri plugin to render math with KaTeX — a port of rehype-katex.",
   "keywords": [
     "satteri",

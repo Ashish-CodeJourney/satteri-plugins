@@ -1,5 +1,11 @@
 # satteri-citation
 
+## 0.1.1
+
+### Patch Changes
+
+- f251f94: Add npm keywords so the packages appear in the Astro integrations library.
+
 ## 0.1.0
 
 ### Minor Changes

@@ -1,5 +1,21 @@
 # @satteri-plugins/example-astro7-site
 
+## 0.0.9
+
+### Patch Changes
+
+- Updated dependencies [f251f94]
+  - satteri-autolink-headings@0.3.1
+  - satteri-breaks@0.3.1
+  - satteri-citation@0.1.1
+  - satteri-github@0.3.1
+  - satteri-katex@0.3.1
+  - satteri-mathjax@0.3.1
+  - satteri-mdx-frontmatter@0.3.1
+  - satteri-sanitize@0.3.1
+  - satteri-slug@0.3.1
+  - satteri-validate-links@0.4.1
+
 ## 0.0.8
 
 ### Patch Changes
